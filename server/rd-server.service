@@ -1,0 +1,14 @@
+# 配对服务器 systemd 服务：
+#   sudo cp dist/rd-server-linux-x64 /usr/local/bin/rd-server && sudo cp server/rd-server.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now rd-server
+[Unit]
+Description=RemoteDesk rendezvous server (P2P address exchange only)
+After=network-online.target
+
+[Service]
+ExecStart=/usr/local/bin/rd-server -p 21116
+Restart=always
+DynamicUser=yes
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleExecutable</key><string>RemoteDesk</string>
+  <key>CFBundleIdentifier</key><string>com.remotedesk.app</string>
+  <key>CFBundleName</key><string>RemoteDesk</string>
+  <key>CFBundleDisplayName</key><string>RemoteDesk 远程协助</string>
+  <key>CFBundleIconFile</key><string>RemoteDesk</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>2.0.0</string>
+  <key>CFBundleVersion</key><string>2.0.0</string>
+  <key>LSMinimumSystemVersion</key><string>10.13</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSPrincipalClass</key><string>NSApplication</string>
+  <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+</dict>
+</plist>
